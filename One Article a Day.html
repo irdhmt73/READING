@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Article a Day - 30天精选英语阅读计划</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-color: #2c3e50;
+            --text-muted: #7f8c8d;
+        }
+
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            text-align: center;
+            padding: 3.5rem 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            margin: 1rem 0 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .dashboard {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 14px;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .dash-item {
+            font-size: 1rem;
+        }
+        
+        .dash-item strong {
+            color: var(--accent-color);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+            padding: 1.8rem;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid rgba(0,0,0,0.03);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(52, 152, 219, 0.15);
+            border-color: rgba(52, 152, 219, 0.3);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .day-badge {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .meta-tag {
+            background-color: #eef2f5;
+            color: #555;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .card h3 {
+            margin: 0 0 0.8rem 0;
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            line-height: 1.5;
+            font-weight: 600;
+        }
+
+        .card .description {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin: 0 0 1.5rem 0;
+            flex-grow: 1;
+            text-align: justify;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #f1f2f6;
+            padding-top: 1.2rem;
+            margin-top: auto;
+        }
+
+        .read-time {
+            font-size: 0.82rem;
+            color: #95a5a6;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .btn {
+            background-color: transparent;
+            border: 2px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 0.55rem 1.2rem;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+            color: white;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2.5rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 5rem;
+            background-color: #ffffff;
+            border-top: 1px solid #eef2f5;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>One Article a Day</h1>
+        <p>视野无界，每日功深：30天外刊原文本精选阅读通关计划</p>
+    </header>
+
+    <div class="container">
+        <div class="dashboard">
+            <div class="dash-item">📅 计划时长：<strong>30 天</strong></div>
+            <div class="dash-item">📚 资源配置：<strong>全原文本 PDF 映射就绪</strong></div>
+            <div class="dash-item">💡 建议频率：<strong>每天 1 篇深度研读</strong></div>
+        </div>
+
+        <div class="grid" id="articleGrid"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 One Article a Day. 助力英语思维与通识能力全面进阶.</p>
+    </footer>
+
+    <script>
+        // 豪华升级版数据集：包含中文名、物理文件名、分类标签、核心导读简介、建议阅读时长
+        const articleData = [
+            { day: 1, tag: "考古发现", time: "5-7分钟", title: "少年与狗在海滩发现远古海象化石", file: "1.boy-dog-discover-bone-2001055880-article_only.pdf", desc: "讲述小男孩和宠物狗在海滩散步时，意外嗅出一块沉重古怪的“烂木头”，竟是数万年前冰河世纪远古海象的腿骨化石。" },
+            { day: 2, tag: "古生物学", time: "6-8分钟", title: "加拿大发现类似罗拉克斯树的稀有化石", file: "2.can-seuss-like-extinct-tree-fossil-2001045797-article_only.pdf", desc: "科学家在加拿大发现了一株3.5亿年前的灭绝树木化石，其外形极其科幻酷似童话，长着密集的刷子状巨型叶片。" },
+            { day: 3, tag: "前沿天文", time: "5-6分钟", title: "韦布望远镜绘制出最新暗物质图谱", file: "3.dark-matter-new-map-2001055086-article_only.pdf", desc: "利用詹姆斯·韦布空间望远镜回传的高清数据，天文学家成功绘制出高分辨率的暗物质骨架图，揭示宇宙隐形力量。" },
+            { day: 4, tag: "地球物理", time: "7-9分钟", title: "研究发现地球内地核自转速度变缓", file: "4.earth-inner-core-spinning-slower-2001036099-article_only.pdf", desc: "地质学家通过分析数十年的地震波数据，发现地球最深处的固体铁质内地核旋转速度似乎正在变慢，引发学术界大讨论。" },
+            { day: 5, tag: "戏剧文化", time: "8-10分钟", title: "舞台迷信知多少：为什么不说祝你好运", file: "5.ela-break-a-leg-2001006244-article_only.pdf", desc: "探讨戏剧界那些传承百年的古老迷信。为什么在演员上台前绝对不能说'Good luck'而必须说'Break a leg'？" },
+            { day: 6, tag: "希腊神话", time: "7-8分钟", title: "希腊神话中的斯芬克斯与其臭名昭著的谜语", file: "6.ela-novel-study-oedipus-sphinx-2001039657-article_only.pdf", desc: "重温俄狄浦斯王与斯芬克斯的经典对决，深度解析那个关于人类生命周期的著名谜语以及斯芬克斯的文化意象。" },
+            { day: 7, tag: "批判思辨", time: "6-8分钟", title: "辩论视角：大学里是否有必要强制学习外语", file: "7.ela-pro-con-foreign-language-study-2001029869-article_only.pdf", desc: "正反观点激烈碰撞：在全球化和智能翻译并存的今天，高等院校是否应该继续把外语列为毕业的强制性硬性指标？" },
+            { day: 8, tag: "流行文化", time: "7-9分钟", title: "文化探讨：我们为什么如此痴迷丧尸题材", file: "8.ela-zombies-fascination-2001048664-article_only.pdf", desc: "从电影、游戏到社会心理学，全方位剖析“丧尸（Zombie）”作为现代文化符号，如何映射人类对末日和未知的集体焦虑。" },
+            { day: 9, tag: "动物行为", time: "5-6分钟", title: "野生大象睡眠研究：每天竟然只睡两小时", file: "9.elem-not-so-sleepy-elephants-27718-article_only.pdf", desc: "通过在象鼻上安装运动追踪器，科学家颠覆性地发现野外非洲象是哺乳动物中的“熬夜冠军”，单次睡眠极短。" },
+            { day: 10, tag: "科技体育", time: "7-8分钟", title: "世界杯球场背后的高科技草皮培育技术", file: "10.high-tech-turfgrass-carpets-2001056501-article_only.pdf", desc: "2026美加墨世界杯对足球场地的草皮提出了严苛标准。科学家利用塑料膜和无常规土壤技术快速繁育顶级天然草皮。" },
+            { day: 11, tag: "心理感知", time: "8-10分钟", title: "情绪与压力如何悄悄改变我们的肢体语言", file: "11.lib-emotions-stress-non-verbal-communication-39903-article_only.pdf", desc: "研究非言语沟通技巧，解读人类在承受潜意识压力或剧烈情绪波动时，身体和面部表情会出卖哪些真实想法。" },
+            { day: 12, tag: "自然科学", time: "6-7分钟", title: "植物的智慧：揭秘大自然中种子的传播", file: "12.lib-how-plants-disperse-seeds-2001010492-article_only.pdf", desc: "精妙的物种繁衍策略：除了风力与动物皮毛，有的植物甚至演化出了像“喷瓜”那样通过定向定向爆炸来弹射种子的奇特技能。" },
+            { day: 13, tag: "社会心理", time: "7-8分钟", title: "深度解析：马斯洛人类需求层次理论", file: "13.lib-Maslow-Hierarchy-of-Needs-Explained-2001007972-article_only.pdf", desc: "系统阐述经典心理学金字塔模型——从最底层的食物、安全等生理需求，到金字塔尖的“自我实现”精神追求。" },
+            { day: 14, tag: "法学思辨", time: "6-7分钟", title: "社会学探讨：惩罚性正义与修复性正义", file: "14lib-types-of-justice-2001024799-article_only.pdf", desc: "对比社会治理的两大基石：做错事是该一味接受对等的监禁惩罚，还是该通过社区服务和经济赔偿来修复被伤害的关系？" },
+            { day: 15, tag: "古代历史", time: "7-9分钟", title: "贫与富的差距：古罗马底层人民的艰难生活", file: "15.lib-ushistory-ancient-rome-society-33742-article_only.pdf", desc: "撕开罗马帝国辉煌的外表，走进庞大奴隶群体和贫民窟阶层的日常生活，并带你围观古罗马标志性的公共社交——澡堂文化。" },
+            { day: 16, tag: "世界历史", time: "9-11分钟", title: "文艺复兴时期的全球文化交融与艺术变革", file: "16.ls-bhp-the-renaissance-2001023113-article_only.pdf", desc: "以宏大的全球史视角重新审视文艺复兴，阐述当时的欧洲艺术与哲学如何受到丝绸之路、非洲贸易等全球网络的深刻滋养。" },
+            { day: 17, tag: "生态危机", time: "6-7分钟", title: "气候警报：全球正迎来新一轮珊瑚白化", file: "17.major-coral-bleaching-event-2001046601-article_only.pdf", desc: "由于温室效应导致海水异常升温，全球范围内的珊瑚虫纷纷排斥体内共生藻类导致白化，海洋生态“雨林”岌岌可危。" },
+            { day: 18, tag: "奇特生物", time: "6-8分钟", title: "世界上最硬核的动物：用铁做外壳的蜗牛", file: "18.most-metal-animal-in-the-world-2001056586-article_only.pdf", desc: "介绍生活在印度洋海底热泉附近的“鳞脚蜗牛”，它能吸收剧毒硫化物并转化为富含铁质的外壳，堪称真正的铁甲武士。" },
+            { day: 19, tag: "古典文学", time: "8-9分钟", title: "阿波罗斩杀巨蟒并建立德尔斐神庙的传说", file: "19.myths-apollo-python-temple-26408-article_only.pdf", desc: "经典希腊神话叙事：光明之神阿波罗如何降临凡间击败危害一方的巨蟒皮同，并在圣地建立了传达神谕的德尔斐神庙。" },
+            { day: 20, tag: "教育前沿", time: "6-7分钟", title: "智能时代：中小学到高校如何融入AI", file: "20.ai-education-middle-school-high-school-2001055079-article_only.pdf", desc: "全景展现前沿校园：从初中数学课上的个性化答疑智能助教，到大学地理系用来扫描3D制图的自主AI四足机器狗。" },
+            { day: 21, tag: "民权历史", time: "5-6分钟", title: "民权运动领袖：马丁·路德·金的奋斗生平", file: "21.bio-civil-rights-mlk-jr-19320-article_only.pdf", desc: "回顾美国黑人民权运动领袖的一生。从轰动全国的蒙哥马利公交车抵制运动，到林肯纪念堂前发表《我有一个梦想》。" },
+            { day: 22, tag: "传奇政治", time: "6-8分钟", title: "女法老哈特谢普苏特的非凡统治与历史谜团", file: "22.bio-world-leader-Hatshepsut-19176-article_only.pdf", desc: "埃及历史上最著名的女法老，她通过精明的外贸和宏伟的建筑树立威信，但死后其大部分历史痕迹却遭到了继任者的系统性抹杀。" },
+            { day: 23, tag: "灵长类学", time: "6-7分钟", title: "行为学研究：红毛猩猩会通过白天打盹补觉", file: "23.orangutans-take-daytime-naps-2001053049-article_only.pdf", desc: "研究发现，苏门答腊红毛猩猩如果前一天晚上因外部干扰没睡好，第二天就会像人类一样通过“午睡”来快速恢复脑力。" },
+            { day: 24, tag: "政治哲学", time: "6-8分钟", title: "历史文献：亨利·戴维·梭罗的《公民不服从》", file: "24.primary-source-thoreau-civil-disobedience-26330-article_only.pdf", desc: "精选哲学经典选段：梭罗阐述当政府法律违背个人良知时，公民应当如何通过非暴力、不合作的手段坚持正义。" },
+            { day: 25, tag: "化学前沿", time: "6-8分钟", title: "纳米科技里程碑：斩获诺奖的量子点", file: "25.quantum-dots-chemistry-nobel-prize-2001042955-article_only.pdf", desc: "详解斩获诺贝尔化学奖的重大发现。这种只有头发丝千分之一粗细的纳米级晶体，如何彻底改变电视显示器与医学肿瘤检测。" },
+            { day: 26, tag: "生物突变", time: "5-7分钟", title: "生物奇观：南乔治亚岛发现罕见黄金企鹅", file: "26.rare-yellow-penguin-2001019272-article_only.pdf", desc: "摄影队在12万只野生企鹅中极其幸运地拍到了一只特殊的个体，它由于基因变异丢失了黑色素，长着一身高贵的纯黄色羽毛。" },
+            { day: 27, tag: "影视经济", time: "7-8分钟", title: "影院经济学：为什么经典老电影重映还疯狂吸金", file: "27.retro-movies-2001053674-article_only.pdf", desc: "分析大银幕的复古潮流。诸如《大白鲨》上映50周年重映依然狂揽票房，揭示大银幕情怀背后的影院宣发与社区社交密码。" },
+            { day: 28, tag: "海洋生物", time: "5-6分钟", title: "鲸鱼的秘密语言：抹香鲸也用元音交流", file: "28.sperm-whales-vowels-2001054671-article_only.pdf", desc: "海洋语言学重大突破。科学家分析了抹香鲸群体发出的“尾声（Coda）”点击声，发现其排列组合规律与人类语言中的元音高度相似。" },
+            { day: 29, tag: "生态奥秘", time: "7-8分钟", title: "壮观的春季迁徙：数亿只候鸟掠过夜空的奥秘", file: "29.spring-bird-migration-2001051154-article_only.pdf", desc: "每年春季，雷达都会捕获到数以亿计的候鸟在夜间横跨大陆的波澜壮阔景象，同时探讨人类灯光污染和气候变化给它们带来的新挑战。" },
+            { day: 30, tag: "绿色环保", time: "5-6分钟", title: "利用秋葵种子制作可降解狂欢节礼花", file: "30.sustainable-mardi-gras-beads-2001055360-article_only.pdf", desc: "新奥尔良狂欢节每年丢弃数吨堵塞下水道的塑料项链。科学家用3D打印和秋葵种子研发出可降解、可入土发芽的环保生态链。" }
+        ];
+
+        const grid = document.getElementById('articleGrid');
+
+        // 动态构建更精细、更多选项与元数据的网页卡片
+        articleData.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'card';
+            
+            card.innerHTML = `
+                <div>
+                    <div class="card-header">
+                        <span class="day-badge">DAY ${item.day}</span>
+                        <span class="meta-tag">${item.tag}</span>
+                    </div>
+                    <h3>${item.title}</h3>
+                    <p class="description">${item.desc}</p>
+                </div>
+                <div class="card-footer">
+                    <span class="read-time">⏱️ 建议: ${item.time}</span>
+                    <a href="${item.file}" target="_blank" class="btn">开始研读</a>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+    </script>
+</body>
+</html>
